@@ -7,6 +7,6 @@ Za uporabo zalednega dela je potreben [Docker](https://www.docker.com/)
 
 ## Zagon zalednega dela
 
-To run the pulled image just use the `docker run IMAGENAME:VERSION` command. You may also wish to run the image with a container name and host port like this: `docker run -d --name CONTAINER_NAME -p HOST_PORT:$CONTAINER_PORT IMAGE_NAME`. We would recomend to use a port of 3000 `HOST_PORT: 3000`
+Za zagon dobljene slike je potrebno uporabit docker ukaz `docker run IMAGENAME:VERSION`. Slika se lahko požene tudi z imenom containerja in portom z ukazom na primer: `docker run -d --name CONTAINER_NAME -p HOST_PORT:$CONTAINER_PORT IMAGE_NAME`. Priporočena je uporaba porta 3000 `HOST_PORT: 3000`
 
-We would recomend the installation of our custom front-end solution which you can find [here](https://github.com/iMinusPlus/polnilnice-frontend).
+Prav tako je priporočljiva uporaba našega čelnega dela ki ga lahko najdemo [tukaj](https://github.com/iMinusPlus/polnilnice-frontend).
