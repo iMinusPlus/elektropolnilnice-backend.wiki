@@ -24,6 +24,9 @@ Funkcionalnosti backenda obsegajo shranjevanje in obdalavo podatkov.
 
 Ker podatke vstavljamo preko administracijske aplikacije ([več o njen na tem naslovu](https://github.com/iMinusPlus/polnilnice-app/wiki)), so pripravljene tudi naslednje operacije. 
 * Odstranitev podatka z uporabo enega izmed zgornjih naslovov ter dodano končnico `/app/remove` (primer uporabe: `elektropolnilnice.eu/users/app/remove`)
+* Dodajanje ali posodobitev podatka z uporabo enega izmed zgornjih naslovov ter dodano končnico `/app`
+
+Pri slednjih dveh se sklepa da ima vsebina pridobljenih podatkov podan `id`
 
 
 
